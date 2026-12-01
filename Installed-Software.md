@@ -29,7 +29,7 @@ Re-generate with:
 | kubectl                        | 1.37.2                         | Git submodule (Go)                       |
 | make                           | 4.4.1-9.el10                   | RPM                                      |
 | microdnf                       | 3.10.1-1.el10                  | RPM                                      |
-| oc                             | 4.22.0                         | Git submodule (Go)                       |
+| oc                             | 5.0.0                          | Git submodule (Go)                       |
 | olot                           | 1.2.1                          | `pip install`                            |
 | openssh-clients                | 9.9p1-29.el10_2                | RPM                                      |
 | openssl                        | 3.5.8-2.el10_2                 | RPM                                      |
