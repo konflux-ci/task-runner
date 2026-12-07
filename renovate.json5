@@ -12,6 +12,18 @@
     "* * 1,15 * *"
   ],
   "prHourlyLimit": 0,
+  "vulnerabilityAlerts": {
+    "enabled": true,
+    "groupName": "security updates ({{manager}})",
+    "packageRules": [
+      {
+        "matchUpdateTypes": [
+          "major"
+        ],
+        "additionalBranchPrefix": "major-"
+      }
+    ]
+  },
   "gitIgnoredAuthors": [
     "github-actions[bot]@users.noreply.github.com",
     "autogenerator[bot]@noreply.konflux-ci.dev"
