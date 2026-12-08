@@ -35,7 +35,7 @@ Re-generate with:
 | openssl                        | 3.5.9-1.el10_3                 | RPM                                      |
 | opm                            | 1.74.0                         | `go install`                             |
 | oras                           | 1.4.0                          | `go install`                             |
-| python3                        | 3.12.16-2.el10_3               | RPM                                      |
+| python3                        | 3.12.16-3.el10_3               | RPM                                      |
 | retry                          | 1.0.1                          | [local](./local-tools/retry)             |
 | rpm                            | 4.19.1.1-29.el10_3             | RPM                                      |
 | rsync                          | 3.5.0-4.el10_3                 | RPM                                      |
