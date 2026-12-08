@@ -9,6 +9,39 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 *Nothing yet*.
 
+## 4.1.0
+
+Date: 2026-12-08
+
+### Installed Software
+
+- `fuse-overlayfs` 1.16-1.el10_1 => 1.17-1.el10
+- `huggingface-hub` 2.3.0 => 2.5.0
+- `oras` 1.3.6 => 1.4.0
+- `skopeo` 1.22.2-6.el10_2 => 1.24.1-1.el10_3
+- `syft` 1.55.0 => 1.57.2
+- `tkn` 0.46.2 => 0.47.0
+- `awscli` 1.46.2 => 1.46.3
+- `buildah` 1.46.0 => 1.46.1
+- `coreutils-single` 9.5-8.el10_2.1 => 9.5-14.el10_3
+- `cosign` 3.1.3 => 3.1.6
+- `curl` 8.12.1-4.el10_2.7 => 8.12.1-9.el10_3
+- `gawk` 5.3.0-6.el10_2.1 => 5.3.0-7.el10
+- `git-core` 2.52.0-1.el10 => 2.52.1-1.el10_3
+- `git-lfs` 3.7.1-5.el10_2.7 => 3.7.1-7.el10_3
+- `jq` 1.7.1-11.el10_2.2 => 1.7.1-13.el10_3
+- `kubectl` 1.37.2 => 1.37.3
+- `olot` 1.2.1 => 1.2.2
+- `openssh-clients` 9.9p1-29.el10_2 => 9.9p1-34.el10_3
+- `openssl` 3.5.8-2.el10_2 => 3.5.9-1.el10_3
+- `python3` 3.12.15-1.el10_2 => 3.12.16-3.el10_3
+- `retry` 1.0.0 => 1.0.1
+- `rpm` 4.19.1.1-23.el10 => 4.19.1.1-29.el10_3
+- `rsync` 3.5.0-3.el10_2 => 3.5.0-4.el10_3
+- `select-oci-auth` 1.0.0 => 1.0.1
+- `subscription-manager` 1.30.12-1.el10 => 1.30.16-1.el10
+- `yq` 4.54.1 => 4.54.3
+
 ## 4.0.0
 
 Date: 2026-11-03
