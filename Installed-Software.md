@@ -13,6 +13,8 @@ Re-generate with:
 | bc                             | 1.07.1-23.el10                 | RPM                                      |
 | buildah                        | 1.46.1                         | `go install`                             |
 | conftest                       | 0.71.1                         | `go install`                             |
+| containers-common              | 6.1-2.el10_3                   | RPM                                      |
+| containers-common-extra        | 6.1-2.el10_3                   | RPM                                      |
 | coreutils-single               | 9.5-14.el10_3                  | RPM                                      |
 | cosign                         | 3.1.6                          | `go install`                             |
 | crun                           | 1.30.1-2.el10_2                | RPM                                      |

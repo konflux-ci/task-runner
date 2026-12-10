@@ -27,7 +27,10 @@ version_arg_overrides = {
     "ssh": ["-V"],
 }
 
-expected_packages = list_packages(REPO_ROOT)
+# these don't ship executables but only configuration files or other dependencies of other tools
+meta_packages = {"containers-common", "containers-common-extra"}
+
+expected_packages = [p for p in list_packages(REPO_ROOT) if p.name not in meta_packages]
 packages_param = [pytest.param(package, id=package.name) for package in expected_packages]
 
 

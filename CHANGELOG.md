@@ -9,12 +9,39 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 *Nothing yet*.
 
+## 5.0.0
+
+Date: 2026-12-10
+
+This is a re-release of 4.1.0 with no changes, to correct a versioning mistake.
+
+The 4.1.0 release updated the `containers-common` RPM version to 6.x.
+This RPM ships common configuration files for container tools like Skopeo and Buildah.
+Version 6 made breaking changes, see blog post: [Podman 6 Configuration File Changes].
+
+The defaults shipped in the task-runner image work out of the box.
+The changes will affect you if you're changing the configuration.
+
+For example, the `/etc/containers/registries.conf` file no longer exists,
+now it's at `/usr/share/containers/registries.conf`.
+And editing the config files directly may be ineffective,
+because options set in drop-in directories (e.g. `registries.conf.d`) take precedence.
+See the [blog post][Podman 6 Configuration File Changes] for more details.
+
+[Podman 6 Configuration File Changes]: https://blog.podman.io/2026/06/podman-6-configuration-file-changes/
+
 ## 4.1.0
+
+> [!WARNING]
+> A breaking change (`containers-common` 6.x) made it into this release unnoticed.
+> The release is mistakenly versioned as 4.1.0, but should have been 5.0.0.
 
 Date: 2026-12-08
 
 ### Installed Software
 
+- BREAKING: `containers-common` 5.8-2.el10 => 6.1-2.el10_3
+- BREAKING: `containers-common-extra` 5.8-2.el10 => 6.1-2.el10_3
 - `fuse-overlayfs` 1.16-1.el10_1 => 1.17-1.el10
 - `huggingface-hub` 2.3.0 => 2.5.0
 - `oras` 1.3.6 => 1.4.0
