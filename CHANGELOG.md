@@ -11,10 +11,16 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## 4.1.0
 
+> [!WARNING]
+> A breaking change (`containers-common` 6.x) made it into this release unnoticed.
+> The release is mistakenly versioned as 4.1.0, but should have been 5.0.0.
+
 Date: 2026-12-08
 
 ### Installed Software
 
+- BREAKING: `containers-common` 5.8-2.el10 => 6.1-2.el10_3
+- BREAKING: `containers-common-extra` 5.8-2.el10 => 6.1-2.el10_3
 - `fuse-overlayfs` 1.16-1.el10_1 => 1.17-1.el10
 - `huggingface-hub` 2.3.0 => 2.5.0
 - `oras` 1.3.6 => 1.4.0
