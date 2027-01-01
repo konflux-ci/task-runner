@@ -16,7 +16,7 @@ Re-generate with:
 | containers-common              | 6.1-2.el10_3                   | RPM                                      |
 | containers-common-extra        | 6.1-2.el10_3                   | RPM                                      |
 | coreutils-single               | 9.5-14.el10_3                  | RPM                                      |
-| cosign                         | 3.1.6                          | `go install`                             |
+| cosign                         | 3.1.7                          | `go install`                             |
 | crun                           | 1.30.1-2.el10_2                | RPM                                      |
 | curl                           | 8.12.1-9.el10_3                | RPM                                      |
 | findutils                      | 4.10.0-5.el10                  | RPM                                      |
@@ -26,9 +26,9 @@ Re-generate with:
 | git-core                       | 2.52.1-1.el10_3                | RPM                                      |
 | git-lfs                        | 3.7.1-7.el10_3                 | RPM                                      |
 | grep                           | 3.11-10.el10                   | RPM                                      |
-| huggingface-hub                | 2.5.0                          | `pip install`                            |
+| huggingface-hub                | 2.8.0                          | `pip install`                            |
 | jq                             | 1.7.1-13.el10_3                | RPM                                      |
-| kubectl                        | 1.37.3                         | Git submodule (Go)                       |
+| kubectl                        | 1.38.0                         | Git submodule (Go)                       |
 | make                           | 4.4.1-9.el10                   | RPM                                      |
 | microdnf                       | 3.10.1-1.el10                  | RPM                                      |
 | oc                             | 4.22.0                         | Git submodule (Go)                       |
@@ -36,7 +36,7 @@ Re-generate with:
 | openssh-clients                | 9.9p1-34.el10_3                | RPM                                      |
 | openssl                        | 3.5.9-1.el10_3                 | RPM                                      |
 | opm                            | 1.74.0                         | `go install`                             |
-| oras                           | 1.4.0                          | `go install`                             |
+| oras                           | 1.5.0                          | `go install`                             |
 | python3                        | 3.12.16-3.el10_3               | RPM                                      |
 | retry                          | 1.0.1                          | [local](./local-tools/retry)             |
 | rpm                            | 4.19.1.1-29.el10_3             | RPM                                      |
@@ -45,8 +45,8 @@ Re-generate with:
 | select-oci-auth                | 1.0.1                          | [local](./local-tools/select-oci-auth)   |
 | skopeo                         | 1.24.1-1.el10_3                | RPM                                      |
 | subscription-manager           | 1.30.16-1.el10                 | RPM                                      |
-| syft                           | 1.57.2                         | `go install`                             |
+| syft                           | 1.58.0                         | `go install`                             |
 | tar                            | 1.35-13.el10_2                 | RPM                                      |
-| tkn                            | 0.47.0                         | `go install`                             |
-| yq                             | 4.54.3                         | `go install`                             |
+| tkn                            | 0.47.3                         | `go install`                             |
+| yq                             | 4.55.1                         | `go install`                             |
 | zip                            | 3.0-45.el10                    | RPM                                      |
