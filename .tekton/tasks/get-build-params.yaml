@@ -17,7 +17,7 @@ spec:
       description: LABELS array for buildah
   steps:
     - name: use-trusted-artifact
-      image: quay.io/konflux-ci/build-trusted-artifacts:latest@sha256:96f3a46c3c7e95bd9fec4bdefaf1199f4e548a4917736453b13dfbfe0252fc24
+      image: quay.io/konflux-ci/build-trusted-artifacts:latest@sha256:c955e79898e0c6dbaeefd182b2353ce5285f9f6fb2ddbef5aa62542be36a334f
       args:
         - use
         - $(params.SOURCE_ARTIFACT)=/tekton/home/source
